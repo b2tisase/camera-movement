@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.It is very beautiful and just what I wanted. However, the text is very small throughout the entire app, making it difficult to read. Is it possible to increase the font size or use a different font so that the text—including the text on buttons—is clearly visible everywhere?googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
 
@@ -38,10 +38,10 @@
     }
 
     body {
-      font-family: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      font-size: 15px;
-      line-height: 1.7;
-      color: var(--text-main);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 17.5px;
+      line-height: 1.75;
+      color: #0f172a;
       background-color: var(--bg-page);
       margin: 0;
       padding: 0;
@@ -69,7 +69,7 @@
     }
     .brand-tag {
       font-weight: 700;
-      font-size: 1.15rem;
+      font-size: 1.2rem;
       letter-spacing: 0.5px;
       color: #0f172a;
       text-decoration: none;
@@ -77,17 +77,20 @@
       align-items: center;
       gap: 8px;
     }
+    .brand-tag small {
+      font-size: 0.85rem !important;
+    }
     .nav-links {
       display: flex;
       flex-wrap: wrap;
       gap: 4px;
     }
     .nav-links a {
-      font-size: 0.86rem;
+      font-size: 1rem;
       font-weight: 500;
       color: #334155;
       text-decoration: none;
-      padding: 7px 11px;
+      padding: 9px 14px;
       border-radius: 6px;
       transition: background 0.15s ease, color 0.15s ease;
     }
@@ -107,6 +110,7 @@
       border-bottom: 1px solid #334155;
     }
     .hero-banner-container h1 {
+      font-family: "Poppins", "Inter", sans-serif;
       font-size: 3rem;
       font-weight: 800;
       margin: 0 0 12px;
@@ -115,10 +119,10 @@
     .hero-banner-container p {
       max-width: 780px;
       margin: 0 auto 24px;
-      font-size: 1.1rem;
+      font-size: 1.18rem;
       color: #cbd5e1;
       font-weight: 300;
-      line-height: 1.6;
+      line-height: 1.65;
     }
 
     /* Main Container */
@@ -138,7 +142,12 @@
       box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
       overflow: hidden; /* Prevents large content from bleeding outside the white card */
     }
+    .edu-section p {
+      font-size: 1.05rem;
+      line-height: 1.75;
+    }
     .section-header {
+      font-family: "Poppins", "Inter", sans-serif;
       font-size: 1.85rem;
       font-weight: 700;
       color: #0f172a;
@@ -151,6 +160,7 @@
       gap: 12px;
     }
     .sub-header {
+      font-family: "Poppins", "Inter", sans-serif;
       font-size: 1.3rem;
       font-weight: 600;
       color: #1e293b;
@@ -209,8 +219,13 @@
       flex-direction: column;
       flex: 1;
     }
+    .card-body p {
+      font-size: 1rem;
+      line-height: 1.68;
+    }
     .card-title {
-      font-size: 1.25rem;
+      font-family: "Poppins", "Inter", sans-serif;
+      font-size: 1.32rem;
       font-weight: 700;
       color: #0f172a;
       margin: 0 0 8px;
@@ -233,9 +248,9 @@
       display: inline-flex;
       align-items: center;
       gap: 5px;
-      padding: 3px 9px;
+      padding: 4px 11px;
       border-radius: 14px;
-      font-size: 0.76rem;
+      font-size: 0.85rem;
       font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.5px;
@@ -283,7 +298,7 @@
       box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
     }
     .diagram-wrap figcaption {
-      font-size: 0.82rem;
+      font-size: 0.92rem;
       color: var(--text-muted);
       margin-top: 6px;
       font-style: italic;
@@ -296,10 +311,10 @@
       list-style-type: disc;
     }
     ul.edu-list li {
-      font-size: 0.93rem;
+      font-size: 1.02rem;
       color: #334155;
       margin-bottom: 6px;
-      line-height: 1.6;
+      line-height: 1.7;
     }
 
     /* Link Pills */
@@ -310,13 +325,17 @@
       background: #eff6ff;
       color: var(--link-blue);
       border: 1px solid #bfdbfe;
-      padding: 6px 14px;
+      padding: 8px 16px;
       border-radius: 20px;
-      font-size: 0.84rem;
+      font-size: 0.98rem;
       font-weight: 500;
       text-decoration: none;
       margin: 4px 6px 8px 0;
       transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .w3-btn {
+      font-size: 1.05rem !important;
+      padding: 12px 22px !important;
     }
     .link-pill:hover {
       background: #dbeafe;
@@ -423,7 +442,7 @@
         display: none;
       }
       .top-nav .nav-links a {
-        font-size: 0.78rem !important;
+        font-size: 0.9rem !important;
         padding: 6px 10px !important;
       }
 
@@ -470,7 +489,7 @@
     <div class="nav-container">
       <a href="#home" class="brand-tag">
         <i class="fa fa-video-camera w3-text-blue"></i>
-        <span>Bitew Studio Lab <small style="font-size:0.75rem; color:#64748b;">(BSL)</small></span>
+        <span>Bitew Studio Lab <small style="font-size:0.85rem; color:#64748b;">(BSL)</small></span>
       </a>
       <nav class="nav-links">
         <a href="#home">Home</a>
@@ -561,7 +580,7 @@
             <p>
               <strong>Why:</strong> To follow an object smoothly to get a unique perspective, usually as either point of view (POV) of the character, following the character, or tracking in front of the character looking back at them to show them moving through space.
             </p>
-            <p style="font-size:0.85rem; color:var(--text-muted);">
+            <p style="font-size:0.96rem; color:var(--text-muted);">
               <em>Note:</em> Not to be confused with the piece of equipment called <em>A Dolly</em>, used to create movement in either a Dolly or Tracking shot.
             </p>
           </div>
@@ -928,7 +947,7 @@
               Positioned behind one character's shoulder looking at the face of the speaking actor. The foreground actor's shoulder establishes depth and grounds the viewer directly inside the conversation. In major film productions, body doubles or stand-ins often sit for the off-camera actor during OTS coverage.
             </p>
             <span class="badge badge-film"><i class="fa fa-film"></i> Masterclass: Heat (1995) Restaurant Scene</span>
-            <p style="font-size:0.86rem;">
+            <p style="font-size:0.96rem;">
               Robert De Niro &amp; Al Pacino face off in a restaurant. Notice how the OTS framing tightens from medium shots into suffocating extreme close-ups as emotional tension escalates.
             </p>
             <a href="https://www.youtube.com/watch?time_continue=439&v=mZjraQagtTo" target="_blank" class="link-pill">
@@ -949,7 +968,7 @@
               Camera sits below the subject, looking up. Makes characters appear powerful, dominant, imposing, or physically threatening.
             </p>
             <span class="badge badge-film"><i class="fa fa-film"></i> Inglourious Basterds (2009)</span>
-            <p style="font-size:0.85rem;">
+            <p style="font-size:0.96rem;">
               Brad Pitt (Aldo Raine) and B.J. Novak looking straight down at carved foreheads.
             </p>
           </div>
@@ -1454,3 +1473,4 @@
   </script>
 </body>
 </html>
+
